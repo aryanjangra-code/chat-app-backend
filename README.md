@@ -20,12 +20,6 @@ PORT=5000
 
 `JWT_SECRET` is required. Keep `.env` private; it is excluded from Git. `CLIENT_URL` must match the browser origin used by the frontend. `PORT` is optional and defaults to `5000`.
 
-## Start the server
-
-```bash
-npm install
-npm run dev
-```
 
 Use `npm start` to run without nodemon. The health endpoint is `GET /api/health`.
 
